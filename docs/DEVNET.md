@@ -38,7 +38,7 @@ scripts/devnet-deploy.sh   # (removed) deployed whatever was missing, then ran t
 
 | Flow | Localnet (`scripts/localnet-e2e.sh`) | V1 devnet (historical `scripts/devnet-deploy.sh`) |
 | --- | --- | --- |
-| register / snapshot / prove / verify / open_session | ✓ | ✓ |
+| register / snapshot / prove / verify / open session | ✓ (`open_session_v2`) | ✓ (`open_session`) |
 | fund through the Blink | ✓ | ✓ |
 | oracle-checked fill | ✓ (fake Pyth accounts at genesis) | skipped by `devnet-deploy.sh`; run `services/e2e/dist/devnet-fill.js` (below) for the real thing against live Pyth prices |
 | owner-proof sweep home | ✓ | ✓ |

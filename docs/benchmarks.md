@@ -21,12 +21,12 @@ rapidsnark-wasm is the planned fallback if a phone exceeds 5 s.
 
 | Operation | Budget requested | Notes |
 | --- | --- | --- |
-| `open_session` | 400,000 CU | Groth16 verify (~80–110k per groth16-solana's own benches) + Poseidon re-derivations + account init |
+| `open_session_v2` | 400,000 CU | Groth16 verify (~80–110k per groth16-solana's own benches) + Poseidon re-derivations + account init |
 | `fill_begin` / `fill_end` | default (200k tx) | whole happy-path fill tx fits the default budget in the e2e |
 | registry `register` | default | 26 Poseidon syscalls for the append + base58 message rebuild |
 
 ## End-to-end (localnet, real validator)
 
 `scripts/localnet-e2e.sh`: register → snapshot → prove → verify →
-open_session → Blink deposit → solver fill → owner-proof sweep, all
+open_session_v2 → Blink deposit → solver fill → owner-proof sweep, all
 passing in roughly a minute including validator boot.

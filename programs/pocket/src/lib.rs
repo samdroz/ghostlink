@@ -14,14 +14,14 @@
 //!   begin/end fill pair;
 //! - the pocket PDA only ever signs SPL Token Transfer/CloseAccount CPIs
 //!   it issues itself (token.rs holds every `invoke_signed` call site);
-//! - `open_session` can never change the home or policy of an existing
+//! - `open_session_v2` can never change the home or policy of an existing
 //!   pocket;
 //! - every root is checked against a 128-root history ring, never a
 //!   single current root;
 //! - `fill_end` measures delivery on the very token account `fill_begin`
 //!   snapshotted, and measures a wrapped-SOL account in lamports, so its
 //!   unsynced lamports are part of the snapshot;
-//! - a captured `open_session` cannot be replayed: each session must
+//! - a captured `open_session_v2` cannot be replayed: each session must
 //!   expire later than every session before it under the same epoch;
 //! - a revoke or an executed policy change retires every session
 //!   authorization issued before it: each binds the pocket's authorization

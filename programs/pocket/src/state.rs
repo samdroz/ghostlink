@@ -177,7 +177,7 @@ pub struct PocketV4 {
     pub bump: u8,
     /// The latest expiry a session had under the current authorization
     /// epoch. A new session must expire later, so a captured
-    /// `open_session` (proof and all) cannot be replayed to reinstate a
+    /// `open_session_v2` (proof and all) cannot be replayed to reinstate a
     /// superseded session. It only drops together with a raise of the epoch,
     /// which already retires every earlier authorization.
     pub max_session_expiry_slot: u64,

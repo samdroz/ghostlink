@@ -19,7 +19,7 @@
  * (`relayerErrorCode` below; the SDK's `RelayerErrorCode` lists them).
  *
  * The instruction allowlist is this file: register, snapshot,
- * open_session, sweep_home (plus the home's missing token accounts),
+ * open_session_v2, sweep_home (plus the home's missing token accounts),
  * propose/cancel change, revoke_session. Nothing else is ever built or
  * signed.
  */
